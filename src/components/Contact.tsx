@@ -180,7 +180,7 @@ const Contact = () => {
                     </a>
                   ))}
                 </div>
-                <a href="https://drive.google.com/file/d/1ycxX-UVmwHJoIaAccH2UqLyMgeZ9RSu1/view?usp=drive_link" target='_blank' download="VudathalaSaiRaviTeja_Resume.pdf" className="block">
+                <a href="https://drive.google.com/file/d/163ffqADD8p2Nd5l-OnIeLyLi2VZUY1cL/view?usp=sharing" target='_blank' download="VudathalaSaiRaviTeja_Resume.pdf" className="block">
                   <Button 
                     className="w-full bg-accent hover:bg-accent/90 text-accent-foreground py-3 hover-lift"
                   >
