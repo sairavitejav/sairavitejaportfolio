@@ -5,16 +5,6 @@ import { Briefcase } from 'lucide-react';
 const Experience = () => {
   const experiences = [
     {
-      role: 'Software Development Mentor',
-      employer: 'NxtWave',
-      duration: 'July 2025 - June 2026',
-      description: [
-        'Mentored 50+ students in Full Stack Development with a strong focus on hands-on coding and real-world problem solving.',
-        'Guided learners through projects, debugging, and coding assessments to strengthen technical foundations.',
-        'Delivered clear explanations of complex concepts, improving student understanding and performance.'
-      ]
-    },
-    {
       role: 'Systems Engineer',
       employer: 'Tata Consultancy Services',
       duration: 'October 2026 - Present',
@@ -22,6 +12,16 @@ const Experience = () => {
         'Currently undergoing training in Python programming and exploring domain-specific business problems as part of the training program.',
         'Developing programming skills through practical exercises, problem-solving activities, and technical assessments.',
         'Collaborating with team members on theme exploration and problem statement development for a digital content management and publishing use case.'
+      ]
+    },
+    {
+      role: 'Software Development Mentor',
+      employer: 'NxtWave',
+      duration: 'July 2025 - June 2026',
+      description: [
+        'Mentored 50+ students in Full Stack Development with a strong focus on hands-on coding and real-world problem solving.',
+        'Guided learners through projects, debugging, and coding assessments to strengthen technical foundations.',
+        'Delivered clear explanations of complex concepts, improving student understanding and performance.'
       ]
     }
   ];
