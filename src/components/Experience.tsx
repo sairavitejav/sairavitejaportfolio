@@ -9,9 +9,8 @@ const Experience = () => {
       employer: 'Tata Consultancy Services',
       duration: 'October 2026 - Present',
       description: [
-        'Currently undergoing training in Python programming and exploring domain-specific business problems as part of the training program.',
-        'Developing programming skills through practical exercises, problem-solving activities, and technical assessments.',
-        'Collaborating with team members on theme exploration and problem statement development for a digital content management and publishing use case.'
+        'Developed a Python Full Stack application using FastAPI as part of ILP, contributing to workflow planning, backend design, and frontend-backend integration; currently upskilling in Python and full-stack development.'
+       
       ]
     },
     {
